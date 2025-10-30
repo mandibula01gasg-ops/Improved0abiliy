@@ -5,8 +5,8 @@ const setupDatabase = async () => {
     host: process.env.MYSQL_HOST,
     port: parseInt(process.env.MYSQL_PORT || "3306"),
     user: process.env.MYSQL_USER,
-    password: process.env.MYSQL_PASSWORD,
-    database: process.env.MYSQL_DATABASE,
+    password: u512039343_SKL,
+    database: "Skandin00.",
   });
 
   console.log("✅ Conectado ao MySQL");
